@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imaichi-dev.github.io/univ-living/sitemap.xml
